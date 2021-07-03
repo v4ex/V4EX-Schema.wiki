@@ -1,8 +1,8 @@
 # Functionalities
 
 ## Modules
-* Schema Publish Service Module _since 1.0_
-* Schema Compile Tool Module _since 1.0_
+* Schema Publish Service Module <sub>since 1.0</sub>
+* Schema Compile Tool Module <sub>since 1.0</sub>
 
 ## Features
-* Feature to Register Schemas for V4EX-Coin _since 1.0_
+* Feature to Register Schemas for V4EX-Coin <sub>since 1.0</sub>
