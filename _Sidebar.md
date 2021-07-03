@@ -1,4 +1,3 @@
-* Home
 * Functionalities
   - Modules
     * Schema Compile Tool Module <sub>since 1.0</sub>
